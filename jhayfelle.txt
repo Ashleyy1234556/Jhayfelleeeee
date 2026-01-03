@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Letter to Jhayfelle</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #ffe6f0; /* Light pink background */
+            color: #d63384; /* Darker pink text */
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 800px;
+            background-color: #ffb3d9; /* Medium pink container */
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border: 2px solid #ff66b3; /* Accent pink border */
+        }
+        h1 {
+            text-align: center;
+            color: #ff1493; /* Deep pink for title */
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+        .signature {
+            text-align: right;
+            font-style: italic;
+            margin-top: 30px;
+            color: #c2185b; /* Deeper pink for signature */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>A Love Letter to My Dearest Jhayfelle</h1>
+        <p>To my dearest Jhayfelle,</p>
+        <p>They say finding a sister who isn’t bound by blood is rare but with you, it came quietly, unexpectedly, and at the exact moment I didn’t know I needed one (Est 2025 nabuild ang friendship ayyy)</p>
+        <p>Writing this made me realize just how special you are, how worthy you are of love and softness, and how genuine your presence has been in my life in the most unplanned ways.</p>
+        <p>How every 1 am chikas weren’t just random conversations. They became my safest pahinga.</p>
+        <p>How every “ate sam naiiyak ako” “ate sam saan ka” reminded me that I was seen, needed, and trusted</p>
+        <p>How every “ate sam notes mo nga” “ate sam nagrreview ka na ba para magreview na ako” meant more to me than you’ll ever know</p>
+        <p>How every “I miss u” —from someone who once felt like a stranger—slowly turned into words spoken by a sister.</p>
+        <p>Ang funny ng timeline ng friendship natin. From being just my fellow avian peep last year—someone I barely noticed to becoming one of my favorite people, one of my constants, one of my safest spaces.</p>
+        <p>Thank you for being there when I needed someone the most—especially when I didn’t even know how to ask.</p>
+        <p>Thank you for letting me witness your ganaps, your growth, your joys, and even your silent struggles.</p>
+        <p>Thank you for choosing me as your sister—because I will always choose you, too.</p>
+        <p>As we step into 2026, I wish you nothing but complete and genuine happiness related to… (wow nag NCP eme)</p>
+        <p>Academics (coz I know how you keep going despite everything)</p>
+        <p>Lovelife (yesss coz I know you deserve so much- a love that is kind, patient, and sure of you)</p>
+        <p>Health (syempre nandito ang foundation ng buhay, wow)</p>
+        <p>Family and Friendships (because no matter what, we are always here for you—palagi, walang iwanan, okay?)</p>
+        <p>You may not realize how grateful I am for your presence, especially during my most OA moments (my downfall moments, my heartbreak moments, my auq na namamaga mata ko moments) —when my messages were filled with “Jhayfelle, ang sakit,” “Jhayfelle, hindi ko na kaya,” “Jhayfelle, ba’t ganun,” and of course, the iconic “Jhayfelle, naiiyak ako” (with picture pa and voice message). Tapos ang reply, “ate sam, mag ice ka namamaga na mata mo huhuhuh”</p>
+        <p>I am endlessly grateful for you. Truly.</p>
+        <p>Wishing you a blessed and beautiful year ahead.</p>
+        <p>And please—don’t ever disappear from my sight. I need you here.</p>
+        <p>Lastly, If I were asked, “What’s your biggest plot twist of 2025?”</p>
+        <p>Meeting Jhayfelle Palattao would definitely be one of my answers. Yung nameet ko po yung kalog, iyakin, marupok, and thoughtful era ni Jhayfelle.</p>
+        <p>In you, I found a sister, a rant buddy, a chika buddy, and someone I can call home when the world feels too loud and too heavy. And for that, I will always be thankful.</p>
+        <p class="signature">With a heart full of gratitude,<br>Your one and only ate sam</p>
+    </div>
+</body>
+</html>
